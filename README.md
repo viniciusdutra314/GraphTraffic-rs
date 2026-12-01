@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> GraphTraffic has been rewritten from scratch in Julia to simplify the workflow and eliminate the need to serialize and deserialize simulation results between Rust and Julia (sorry rustaceans).
+>
+> The [new GraphTraffic repository](https://github.com/viniciusdutra314/GraphTraffic) brings together the Julia library, the research paper, and the code used to run the experiments and generate the figures.
+
 # GraphTraffic-rs
 
 Rust simulator for network traffic on connected undirected graphs. It loads graphs from an edge list, runs message-passing simulations with configurable routing, applies optional modifiers/observers, and persists results to a HDF5 file.
